@@ -471,7 +471,7 @@
   "idf.toolsPath": "/home/teaguy21/.espressif",
   "idf.gitPath": "git",
   "idf.pythonInstallPath": "/usr/bin/python3",
-  "dart.flutterSdkPath": "/home/teaguy21/development/flutter",
+  "dart.flutterSdkPath": "/home/teaguy21/Documents/App/SDK/flutter",
   "extensions.ignoreRecommendations": true,
   "dart.mcpServer": true,
   "github.copilot.nextEditSuggestions.enabled": false,

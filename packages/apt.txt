@@ -221,6 +221,7 @@ gparted
 gpg-agent
 graphviz
 grep
+gridcraft
 grim
 groff-base
 grub2-common
@@ -884,4 +885,3 @@ zenity
 zip
 zlib1g-dev
 zoom
-zsh

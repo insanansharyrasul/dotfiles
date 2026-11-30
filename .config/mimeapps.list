@@ -53,6 +53,7 @@ application/wps-office.uopt3=wps-office-prometheus.desktop
 application/wps-office.uot3=wps-office-prometheus.desktop
 application/wps-office.uott3=wps-office-prometheus.desktop
 x-scheme-handler/t3code=com.t3tools.T3Code.desktop
+image/svg+xml=org.gnome.eog.desktop
 
 [Added Associations]
 text/x-python3=org.gnome.gedit.desktop;code_code.desktop;code_code-url-handler.desktop;
