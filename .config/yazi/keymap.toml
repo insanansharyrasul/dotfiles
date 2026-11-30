@@ -47,3 +47,8 @@ desc = "Compress with ouch"
 on   = "<A-f>"
 run  = '''shell --orphan -- sh -c 'd=$1; [ -d "$d" ] || d=$(dirname "$d"); exec nemo "$d"' sh %h'''
 desc = "Open hovered folder (or file's folder) in Nemo"
+
+[[mgr.prepend_keymap]]
+on   = ["c", "j"]
+run  = '''shell --block -- sh -c 'ffmpeg -n -i "$1" -frames:v 1 -q:v 2 "${1%.*}.jpg"' sh %h'''
+desc = "Convert hovered file to .jpg (ffmpeg)"
