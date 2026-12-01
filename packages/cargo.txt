@@ -1,4 +1,5 @@
 alacritty
+bottom
 cargo-edit
 cargo-generate
 cargo-watch
