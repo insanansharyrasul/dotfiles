@@ -51,8 +51,9 @@ if not string match -q -- $PNPM_HOME $PATH
   set -gx PATH "$PNPM_HOME" $PATH
 end
 
-bind -M insert \cf forward-char
-
+bind -M insert ctrl-e accept-autosuggestion
+bind -M insert ctrl-space accept-autosuggestion
+bind -M insert alt-f forward-word
 # g++-14
 set -gx CC gcc-14
 set -gx CXX g++-14
