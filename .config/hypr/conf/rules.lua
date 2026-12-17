@@ -30,6 +30,7 @@ hl.window_rule({ match = { title = "^(Open File)$" }, float = true })
 hl.window_rule({ match = { title = "^(Open Folder)$" }, float = true })
 hl.window_rule({ match = { title = "^(Save File)$" }, float = true })
 hl.window_rule({ match = { title = "^(Save As)$" }, float = true })
+hl.window_rule({ match = { class = "com.modrinth.ModrinthApp" }, float = true })
 hl.window_rule({ match = { class = "^nemo$", title = "Properties" }, float = true })
 
 -- Generic dialog patterns

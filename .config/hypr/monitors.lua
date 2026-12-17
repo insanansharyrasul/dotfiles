@@ -9,7 +9,7 @@ hl.monitor({
 
 hl.monitor({
   output = "HDMI-A-1",
-  mode = "highres",
+  mode = "1920x1080@50.00",
   position = "auto-right",
   scale = 1,
   -- mirror = "eDP-1"
