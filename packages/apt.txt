@@ -270,6 +270,7 @@ hyphen-en-us
 hypridle
 hyprland
 hyprlock
+hyprpolkitagent
 ibus
 ibus-gtk
 ibus-gtk3

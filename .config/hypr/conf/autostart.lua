@@ -4,8 +4,7 @@
 
 hl.on("hyprland.start", function()
     -- Raw
-    hl.dispatch(hl.dsp.exec_raw("dbus-update-activation-environment --systemd WAYLAND_DISPLAY XDG_CURRENT_DESKTOP"))
-    hl.dispatch(hl.dsp.exec_raw("lxpolkit"))
+    hl.dispatch(hl.dsp.exec_raw("dbus-update-activation-environment --systemd WAYLAND_DISPLAY XDG_CURRENT_DESKTOP && systemctl --user start hyprpolkitagent"))
     hl.dispatch(hl.dsp.exec_raw("swaync"))
     hl.dispatch(hl.dsp.exec_raw("kdeconnect-indicator"))
     hl.dispatch(hl.dsp.exec_raw("hypridle"))
