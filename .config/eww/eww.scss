@@ -470,7 +470,7 @@ tooltip label {
 
 .bar-h .privacy {
   font-size: 18px; /* same 0.79em mic glyph as .icon-mic */
-  margin: 0 0 0 8px;
+  margin: 0 0 0 10px;
 }
 
 .bar-h .notif-icon {
@@ -485,7 +485,7 @@ tooltip label {
 /* -- right cluster: clock + power -- */
 .bar-h .clock {
   padding: 2px 6px;
-  margin: 0 2px 0 10px;
+  margin: 0 2px 0 0;
 }
 
 .bar-h .clock-hour {
@@ -517,4 +517,29 @@ tooltip label {
 .icon-bat {
   color: $blue;
   font-size: 10px;
+}
+
+// -- Systray (`* { all: unset }` strips the GTK menu styling) --
+.tray {
+  padding: 0 4px 0 10px;
+}
+
+.tray menu {
+  background-color: $surface;
+  border-radius: 8px;
+  padding: 4px;
+}
+
+.tray menuitem {
+  color: $foreground;
+  padding: 4px 8px;
+}
+
+.tray menuitem:hover {
+  background-color: rgba(255, 255, 255, 0.1);
+}
+
+.tray separator {
+  background-color: rgba(255, 255, 255, 0.15);
+  min-height: 1px;
 }

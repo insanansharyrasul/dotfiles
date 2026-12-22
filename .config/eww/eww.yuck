@@ -115,7 +115,8 @@
           (vol-h)
           (bri-h)
           (wifi)
-          (privacy-h))
+          (privacy-h)
+          (systray :icon-size 16 :spacing 10 :class "tray" :valign "center"))
         (clock-h)
         (powermenu-h))
       (box :halign "start" :valign "center" :space-evenly false
