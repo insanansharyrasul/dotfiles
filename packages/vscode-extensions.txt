@@ -1,4 +1,7 @@
 github.vscode-pull-request-github
 mhutchie.git-graph
 myriad-dreamin.tinymist
+pkief.material-icon-theme
+svelte.svelte-vscode
+teabyii.ayu
 vscodevim.vim
